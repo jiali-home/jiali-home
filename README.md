@@ -1,7 +1,7 @@
 ## Hi I'm Jia Li ✨
 
 ## About me
-- 🎓 Second year PhD student @utd
+- 🎓 Second year PhD candidate @utd
 - 🔬 Research interests: Computer Vision and Machine Learning
 - 📫 How to reach me: Jia.Li@utdallas.edu
 - 🌐 My homepage: https://jiali-home.github.io/
